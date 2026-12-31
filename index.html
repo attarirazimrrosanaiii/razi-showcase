@@ -563,6 +563,103 @@ h1{font-size:clamp(3rem,7vw,4.8rem);text-shadow:0 7px 24px rgba(21,59,43,.08)}
 .product-default{position:absolute;inset:4%;width:92%;height:92%;display:block;background-image:url('assets/products/default-catalog.svg');background-size:400% 200%;background-repeat:no-repeat;border-radius:8px;z-index:1;pointer-events:none}
 #modalArt .product-default{inset:5%;width:90%;height:90%;background-size:400% 200%;border-radius:10px}
 @media(max-width:640px){.product-default{inset:7%;width:86%;height:86%}}
+
+/* RAZI BOTANICAL — editorial identity */
+:root{--green-900:#102a21;--green-800:#173d30;--green-700:#245541;--green-600:#326d53;--green-500:#4d8768;--cream:#f3eddf;--cream-2:#e7deca;--paper:#faf8f1;--card:#fffdf7;--ink:#202b24;--ink-2:#5c655c;--ink-3:#858b7e;--saffron:#c69b58;--saffron-2:#a77a3e;--saffron-soft:#f0dfbd;--pom:#a65d50;--rose:#a46e78;--teal:#507b78;--shadow:0 14px 38px rgba(23,45,33,.10);--rad:20px}
+body{font-family:'Vazirmatn','Segoe UI',Tahoma,sans-serif;color:var(--ink);background:var(--paper);background-image:radial-gradient(ellipse at 6% 8%,rgba(198,155,88,.09),transparent 34%),radial-gradient(ellipse at 94% 34%,rgba(50,109,83,.055),transparent 30%)}
+h1,.sec-title,.hero-tag,.tea-letter h3,.ritual-copy h3,.ready-message h3,.brand-t b,.fbrand b{font-family:'Noto Naskh Arabic','Vazirmatn',serif;letter-spacing:-.025em}
+.wrap{max-width:1240px;padding-left:26px;padding-right:26px}
+@media(max-width:640px){.wrap{padding-left:17px;padding-right:17px}}
+.nav{background:rgba(250,248,241,.97);border-bottom:1px solid rgba(167,122,62,.22);box-shadow:0 4px 18px rgba(23,45,33,.045);-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.nav .wrap{gap:18px}.brand{flex-shrink:0}.brand svg{width:42px;height:42px;margin-left:11px}.brand-t b{font-size:1.2rem;color:var(--green-900)}.brand-t span{font-size:.68rem}
+.nlinks{gap:2px}.nlink{padding:9px 12px;font-size:.86rem;color:#59665c;border-radius:999px}.nlink.act{background:#e9eee5;color:var(--green-800)}.nlink.act::after{display:none}
+.nacts{gap:8px}.nacts .btn{margin-right:0}.iconbtn{border-color:rgba(23,61,48,.16);background:#fffdf7}
+.btn{background:var(--green-800);border:1px solid var(--green-800);color:#fffdf7;box-shadow:0 7px 18px rgba(23,61,48,.16);border-radius:13px}
+.btn:hover{background:var(--green-700);box-shadow:0 9px 22px rgba(23,61,48,.2)}.btn-ghost{background:transparent;color:var(--green-800);border:1px solid rgba(36,85,65,.34);box-shadow:none}.btn-ghost:hover{background:#edf1e9;box-shadow:none}
+.menu{background:#fbf9f2;border-color:rgba(167,122,62,.22);box-shadow:0 18px 32px rgba(16,42,33,.12)}.mlink{border-bottom-color:rgba(167,122,62,.15)}
+.hero{padding:calc(var(--nav-h) + 54px) 0 64px;background:linear-gradient(115deg,rgba(250,248,241,.98),rgba(243,237,223,.83));border-bottom:1px solid rgba(167,122,62,.16);overflow:hidden;position:relative}
+.hero::after{content:"";position:absolute;left:-130px;bottom:-210px;width:440px;height:440px;border:1px solid rgba(167,122,62,.18);border-radius:50%;pointer-events:none}
+.hero-grid{display:grid!important;grid-template-columns:minmax(0,1.02fr) minmax(330px,.88fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero-txt{max-width:none;margin:0;padding:0!important;position:relative;z-index:2}.hero-art-col{display:block!important;min-width:0;position:relative;z-index:1}
+.hero-art{max-width:470px;margin:0 auto;will-change:auto}.tea-photo-frame{aspect-ratio:.94/1;width:100%;max-height:530px;border:7px solid rgba(255,253,247,.94);border-radius:44% 44% 26px 26px / 35% 35% 24px 24px;box-shadow:0 24px 54px rgba(23,45,33,.16),0 0 0 1px rgba(167,122,62,.25);background:#31483a}
+.tea-hero-photo{animation:none!important;transform:none!important;filter:saturate(.94) contrast(1.02)}.tea-photo-frame::before{background:linear-gradient(180deg,rgba(16,42,33,.02) 38%,rgba(16,42,33,.68) 100%)}.tea-photo-frame::after{inset:12px;border-color:rgba(255,253,247,.48)}
+.tea-photo-label{right:24px;bottom:24px}.tea-photo-label span{font-family:'Vazirmatn',sans-serif;letter-spacing:0;color:#f0dfbd}.tea-photo-label b{font-size:1.42rem}
+.overline{padding:7px 14px;background:#edf1e8;border:1px solid #d5dfd2;color:var(--green-800);box-shadow:none;font-size:.79rem}.overline .ic{color:var(--saffron-2)}
+h1{font-size:clamp(3.2rem,6.5vw,5.15rem);line-height:1.18;margin:19px 0 4px;color:var(--green-900)}
+h1 .grad{background:linear-gradient(110deg,#a7783d,#d4ae70 55%,#8b6941);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-tag{font-size:clamp(1.25rem,2.1vw,1.65rem);font-weight:800;color:var(--green-700);margin:7px 0 14px}.lead{font-size:.98rem;line-height:2.15;max-width:52ch;color:#56645a;margin-bottom:24px}
+.cta-row{gap:9px;margin-bottom:20px}.cta-row .btn{margin:0 0 8px}.hero-ids{gap:8px;margin-bottom:22px}.idchip{margin:0;background:rgba(255,253,247,.78);box-shadow:none;border-color:rgba(36,85,65,.13)}.idchip .open{font-size:.78rem}
+.stats{max-width:470px;border-top:1px solid rgba(167,122,62,.25);padding-top:17px}.stat-n{font-family:'Noto Naskh Arabic','Vazirmatn',serif;color:var(--green-800)}.stat span{color:#737d72}
+.fchip{background:rgba(255,253,247,.95);box-shadow:0 8px 22px rgba(23,45,33,.10);animation:none;backdrop-filter:none}.fchip.f1{top:8%;left:-5%}.fchip.f2{bottom:12%;right:-4%}
+.art-cap{color:#748074;text-align:center;font-size:.77rem}.art-cap b{color:var(--saffron-2)}
+.sec{padding:82px 0}.sec-head{margin-bottom:30px;max-width:720px}.sec-ov{color:var(--saffron-2);font-size:.77rem;letter-spacing:.04em}.sec-ov::before{background:var(--saffron-2);width:32px}
+.sec-title{font-size:clamp(2rem,3.6vw,2.75rem);line-height:1.48;color:var(--green-900)}.sec-lead{font-size:.9rem;line-height:2.1;color:#657166;max-width:62ch}
+.catalog{background:rgba(255,253,247,.66);border-top:1px solid rgba(167,122,62,.10);border-bottom:1px solid rgba(167,122,62,.10)}
+.searchbox{margin:0 0 15px}#searchInput{min-height:58px;padding:14px 58px 14px 48px;border-radius:15px;border:1px solid #d8dfd4;background:#fffefa;box-shadow:0 5px 18px rgba(23,45,33,.055);font-size:.94rem}
+#searchInput:focus{border-color:var(--green-600);box-shadow:0 0 0 3px rgba(50,109,83,.12)}.searchbox .ic-search{color:var(--green-700);width:22px;height:22px}
+.sugrow{gap:5px;margin-bottom:18px}.sugrow b{color:#758075}.sug{padding:6px 12px;border-radius:999px;background:#f1f3ec;border-color:#e1e7dc;color:#4e6355}.sug:hover{background:#e4ebe0;transform:none}
+.chiprow{margin-bottom:12px}.chipscroll{scrollbar-width:none;padding:2px 1px 7px;gap:7px}.chipscroll::-webkit-scrollbar{display:none}.chip{margin:0;padding:8px 14px;background:#fffefa;border:1px solid #e0e4da;font-size:.8rem}
+.chip.act{background:var(--green-800);border-color:var(--green-800);box-shadow:none;color:#fffdf7}
+.needrow{display:flex;gap:7px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px 0 8px;margin-bottom:12px}.needrow::-webkit-scrollbar{display:none}.need{flex-shrink:0;margin:0;padding:8px 12px;border-radius:11px;border-color:#e2e6de;background:#f8f8f2;font-size:.75rem}.need:hover{transform:none;box-shadow:none}
+.toolbar{padding-top:13px;margin-bottom:16px;border-top:1px solid rgba(167,122,62,.18)}#resultCount{font-size:.82rem;color:var(--green-800)}.selwrap select{background:#fffefa;border-color:#dfe4da;border-radius:10px}
+#resetBtn{background:#f1ebe0;color:#7e5e39}#resetBtn:hover{background:#e9dfcd}
+.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:17px;min-height:180px}
+.card{border:1px solid rgba(167,122,62,.17);border-radius:17px;background:#fffefa;box-shadow:0 5px 18px rgba(23,45,33,.045);transition:box-shadow .2s ease,border-color .2s ease;transform:none!important;transform-style:flat}
+.card:hover{transform:translateY(-2px)!important;box-shadow:0 11px 26px rgba(23,45,33,.09);border-color:rgba(167,122,62,.34)}
+.card-art{padding-top:82%;background:linear-gradient(145deg,#f0eddf,#f8f6ee)!important}.card-art>svg{opacity:.10}.card-art>img.product-photo{inset:6%;width:88%;height:88%;object-fit:contain}
+.product-default{inset:6%;width:88%;height:88%}.badge-cat{top:10px;right:10px;border-color:rgba(36,85,65,.12)!important;background:rgba(255,253,247,.91)!important;color:var(--green-800)!important;font-size:.67rem}
+.badge-feat{top:10px;left:10px;background:#ead9b7;color:#69512d;box-shadow:none}.stock,.glare{display:none!important}
+.card-body{padding:14px 15px 15px}.card-name{font-family:'Noto Naskh Arabic','Vazirmatn',serif;font-size:1.08rem;font-weight:800;color:var(--green-900);line-height:1.55}
+.card-short{font-size:.78rem;line-height:1.9;color:#6b756c;margin:4px 0 10px;min-height:2.8em}.card-tags{gap:4px;margin-bottom:10px}
+.tag{background:#f0f2eb;color:#687768;margin:0;padding:3px 8px;font-size:.63rem}.card-cta{font-size:.77rem;color:var(--green-700)}
+.tea-house{background:linear-gradient(180deg,#f3eddf,#f8f5eb)}.tea-letter,.tea-ritual-card{border-color:rgba(167,122,62,.20);border-radius:23px;box-shadow:0 12px 32px rgba(23,45,33,.07)}
+.tea-letter{background:linear-gradient(145deg,#fffdf7,#f2ead9);padding:38px}.tea-letter::after{border-color:rgba(167,122,62,.2)}
+.tea-letter h3,.ritual-copy h3{font-family:'Noto Naskh Arabic','Vazirmatn',serif;font-size:1.8rem;color:var(--green-900)}
+.taste-note{background:rgba(255,253,247,.76);border-color:rgba(167,122,62,.16)}.taste-note b{color:var(--green-900)}
+.tea-ritual-card{background:#183b2e;color:#f8f3e8}.tea-ritual-card::before{opacity:.1}.ritual-copy h3{color:#f4e8cf}
+.ritual-copy ol li b{color:#f0dfbd}.ritual-copy ol li span,.ritual-foot{color:rgba(255,253,247,.72)}
+.tea-quote{margin-top:28px;color:#8b6c3f}.tea-quote p{font-family:'Noto Naskh Arabic','Vazirmatn',serif;color:var(--green-800);font-size:1.2rem}
+.faq{background:#faf8f1}.faq-item{border-radius:14px;border-color:#e5e2d7;box-shadow:none}.faq-item[open]{border-color:#c9b38d;box-shadow:0 8px 20px rgba(23,45,33,.055)}
+.faq-item summary{color:var(--green-900);font-size:.87rem}.faq-item summary i{background:#eee7d8;color:#947140}
+.ready-message{border-color:rgba(167,122,62,.2);background:linear-gradient(125deg,#f1eadb,#fffdf7);border-radius:19px}.question-copy{border-color:#e4e0d5;background:#fffdf9}
+.question-copy:hover{transform:translateY(-2px);box-shadow:0 7px 16px rgba(23,45,33,.06)}
+.about{background:linear-gradient(145deg,#f2eddf,#faf8f1)}.vcard{border-radius:16px;border-color:#e5e1d6;box-shadow:0 5px 18px rgba(23,45,33,.04)}
+.vcard h3{font-family:'Noto Naskh Arabic','Vazirmatn',serif;color:var(--green-900);font-size:1.12rem}
+.visit{background:linear-gradient(145deg,#112c22,#1c4635)}.visit .sec-title{color:#fff9ee}.visit .sec-lead{color:rgba(255,249,238,.74)}
+.visit-card,.map-card{border-color:rgba(240,223,189,.16);border-radius:19px;background:rgba(255,255,255,.045);box-shadow:none}
+.vcard-title{font-family:'Noto Naskh Arabic','Vazirmatn',serif;color:#efdbb5}.addr-city{font-family:'Noto Naskh Arabic','Vazirmatn',serif;font-size:1.85rem}
+.rrow{border-color:rgba(240,223,189,.16);background:rgba(255,255,255,.06)}.visit-card .rrow{padding:11px 12px}
+footer{background:#102a21}footer .foot-grid{padding-top:44px}footer .fcol h4{font-family:'Noto Naskh Arabic','Vazirmatn',serif;font-size:1.05rem}footer .foot-bar{border-top-color:rgba(240,223,189,.18)}
+.mobile-dock{display:none}
+@media(max-width:1050px){.nlinks{gap:0}.nlink{padding:8px 9px;font-size:.8rem}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-grid{gap:28px;grid-template-columns:minmax(0,1fr) minmax(280px,.8fr)}}
+@media(max-width:820px){
+ .hero{padding:calc(var(--nav-h) + 32px) 0 48px}.hero-grid{display:grid!important;grid-template-columns:1fr;gap:22px}.hero-txt{max-width:700px}.hero-art-col{display:block!important;grid-row:2}.hero-art{max-width:390px}
+ .tea-photo-frame{aspect-ratio:1.25/1;max-height:330px;border-radius:28px}.fchip{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .about-txt{position:static}.visit-grid{display:grid;grid-template-columns:1fr;gap:14px}.visit-card{margin-left:0}
+ .mobile-dock{position:fixed;right:12px;left:12px;bottom:calc(9px + env(safe-area-inset-bottom,0px));z-index:58;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:8px 7px 7px;border:1px solid rgba(167,122,62,.22);border-radius:18px;background:rgba(255,253,247,.97);box-shadow:0 9px 28px rgba(16,42,33,.15)}
+ .mobile-dock a{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;min-height:48px;border-radius:12px;color:#697569;font-size:.67rem;font-weight:800}
+ .mobile-dock a svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+ .mobile-dock a:active,.mobile-dock a:focus-visible{background:#eaf0e8;color:var(--green-800)}
+ .fabwrap{bottom:calc(77px + env(safe-area-inset-bottom,0px));right:14px}body{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
+ .nav{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.searchbox{position:sticky;top:calc(var(--nav-h) + 8px);z-index:32;padding:5px 0;background:rgba(250,248,241,.94)}
+ .ticker-track{animation:none!important;transform:none!important}.ticker-track span:nth-child(2){display:none}
+}
+@media(max-width:600px){
+ .wrap{padding-left:16px;padding-right:16px}.sec{padding:56px 0}.sec-head{margin-bottom:20px}.sec-title{font-size:1.85rem}.sec-lead{font-size:.82rem}
+ h1{font-size:3.1rem}.lead{font-size:.86rem;line-height:2.1}.hero-tag{font-size:1.17rem}.hero-art{max-width:340px}
+ .tea-photo-frame{aspect-ratio:1.18/1;max-height:290px;border-width:5px}.stats{max-width:none}.stat-n{font-size:1.5rem}.stat span{font-size:.68rem}
+ .searchbox{top:calc(var(--nav-h) + 4px)}#searchInput{min-height:52px;font-size:.83rem;padding-right:48px}.sugrow{gap:3px}.sugrow b{width:100%;margin-bottom:3px}
+ .chip{font-size:.73rem;padding:7px 11px}.need{font-size:.7rem;padding:7px 10px}.grid{gap:10px}.card-art{padding-top:88%}.card-body{padding:10px 11px 12px}
+ .card-name{font-size:.94rem}.card-short{font-size:.69rem;line-height:1.8;min-height:2.5em}.card-cta{font-size:.7rem}.badge-cat{font-size:.57rem;padding:2px 7px}
+ .tea-letter{padding:25px 19px}.tea-letter h3,.ritual-copy h3{font-size:1.42rem}.taste-notes{gap:6px}.taste-note{padding:9px 7px}.taste-note small{font-size:.62rem}
+ .tea-ritual-card{padding:23px 17px}.faq-grid{grid-template-columns:1fr}.ready-message{padding:17px}.ready-message-actions{grid-template-columns:1fr}
+ .visit-card,.map-card{padding:18px 15px}.rrow{gap:5px;padding:9px 8px}.ravatar{width:34px;height:34px;margin-left:6px}.rinfo bdi{font-size:.75rem}
+ .rrow .btn{padding:7px 9px;font-size:.72rem}.map-svg{max-height:240px}footer .foot-grid{padding:32px 0 22px}
+}
+@media(prefers-reduced-motion:reduce){.tea-hero-photo,.steam-wisp,.fchip,.ticker-track{animation:none!important;transition:none!important}}
+.lowfx .tea-hero-photo,.lowfx .steam-wisp,.lowfx .cup-steam,.lowfx .ticker-track{animation:none!important}
+.lowfx .nav,.lowfx .card,.lowfx .btn{transition:none!important}
+
 </style>
 </head>
 <body>
@@ -627,7 +724,7 @@ h1{font-size:clamp(3rem,7vw,4.8rem);text-shadow:0 7px 24px rgba(21,59,43,.08)}
         </span>
         <h1 data-rise style="--d:.18s">عطاری <span class="grad">رازی</span></h1>
         <p class="hero-tag" data-rise style="--d:.26s">روایتی از عطرِ طبیعت، برای سلیقه‌های خاص 🌿</p>
-        <p class="lead" data-rise style="--d:.34s">از رنگِ دمنوش‌های گل‌دار تا عطرِ ادویه‌های خوش‌طعم؛ در قفسه‌های رازی، انتخاب‌ها را با حوصله ورق بزنید. این‌جا هر محصول فرصتی است برای آشنایی با یک رایحه، یک مزه و یک رسمِ قدیمی. ویژگی‌های هر محصول را ببینید و برای آشنایی بیشتر، مهمان عطاری رازی در قوچان شوید.</p>
+        <p class="lead" data-rise style="--d:.34s">از رایحه‌ی گل‌های خشک تا رنگ دمنوش‌ها و عطر ادویه‌های اصیل؛ در رازی، دنیای گیاهان و طعم‌های طبیعی را با نگاهی تازه کشف کنید.</p>
         <div class="cta-row" data-rise style="--d:.42s">
           <a class="btn" href="#catalog" data-scroll="#catalog">
             <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20C4 10 10 4 20 4c0 10-6 16-16 16z"/><path d="M4 20c5-5 9-9 13-13"/></svg>
@@ -655,9 +752,9 @@ h1{font-size:clamp(3rem,7vw,4.8rem);text-shadow:0 7px 24px rgba(21,59,43,.08)}
           </span>
         </div>
         <div class="stats" data-rise style="--d:.58s">
-          <div class="stat"><b class="stat-n" id="statProducts" data-n="0">۰</b><span>قلم موجود</span></div>
+          <div class="stat"><b class="stat-n" id="statProducts" data-n="0">۰</b><span>محصول در ویترین</span></div>
           <div class="stat"><b class="stat-n" id="statCats" data-n="8">۰</b><span>دسته‌بندی</span></div>
-          <div class="stat"><b class="stat-n" data-n="100">۰</b><span>٪ طبیعی</span></div>
+          
         </div>
       </div>
       <div class="hero-art-col" data-rise style="--d:.3s">
@@ -738,14 +835,14 @@ h1{font-size:clamp(3rem,7vw,4.8rem);text-shadow:0 7px 24px rgba(21,59,43,.08)}
     <div class="tea-house-head" data-reveal>
       <span class="sec-ov">یک رسمِ گرم، یک مکثِ دلنشین</span>
       <h2 class="sec-title">چایخانه‌ی کوچکِ رازی</h2>
-      <p class="sec-lead">گاهی تمامِ چیزی که لازم داریم، چند دقیقه آرام نشستن کنار یک فنجان خوش‌عطر است؛ بی‌عجله، بی‌هیاهو، با طعمی که خاطره می‌سازد.</p>
+      <p class="sec-lead">گاهی چند دقیقه مکث کنار یک فنجان خوش‌عطر کافی‌ست؛ بی‌عجله، بی‌هیاهو و با حال‌وهوای عطرهای آشنا.</p>
     </div>
     <div class="tea-house-grid">
       <div class="tea-letter" data-reveal style="--d:80ms">
         <span class="tea-letter-mark" aria-hidden="true">ر</span>
         <span class="tea-kicker">یادداشتِ عطار</span>
         <h3>برای عصرهایی که بویِ خانه می‌دهند</h3>
-        <p>در ویترین رازی، از گل محمدی و بابونه تا چای میوه‌ای و به‌لیمو، انتخاب‌هایی برای دوست‌داران عطر و طعم دمنوش‌ها کنار هم قرار گرفته‌اند. ترکیب هر فنجان را می‌شود با توجه به ذائقه، رایحه‌ی دلخواه و رایحه و طعم انتخاب کرد.</p>
+        <p>در ویترین رازی، از گل محمدی و بابونه تا چای میوه‌ای و به‌لیمو، انتخاب‌هایی برای دوست‌داران عطر و طعم دمنوش‌ها کنار هم قرار گرفته‌اند. ترکیب هر فنجان را می‌شود با توجه به ذائقه و رایحه‌ی دلخواه انتخاب کرد.</p>
         <div class="taste-notes" aria-label="یادداشت‌های طعمی چند محصول">
           <div class="taste-note"><span class="taste-dot rose-dot"></span><b>گل محمدی</b><small>گلی، لطیف و خوش‌عطر</small></div>
           <div class="taste-note"><span class="taste-dot citrus-dot"></span><b>به‌لیمو</b><small>رایحه‌ای روشن و مرکباتی</small></div>
@@ -766,7 +863,7 @@ h1{font-size:clamp(3rem,7vw,4.8rem);text-shadow:0 7px 24px rgba(21,59,43,.08)}
           <h3>از انتخاب تا عطرِ آخر</h3>
           <ol>
             <li><b>رایحه را انتخاب کنید</b><span>گل‌دار، میوه‌ای یا گیاهی؛ هر کدام حال‌وهوای خودش را دارد.</span></li>
-            <li><b>برچسب را بخوانید</b><span>مقدار، زمان دم‌کشیدن و هشدارها را از بسته‌بندی همان محصول دنبال کنید.</span></li>
+            <li><b>برچسب را بخوانید</b><span>ترکیبات و ویژگی‌های هر دمنوش را پیش از آماده‌سازی بررسی کنید.</span></li>
             <li><b>با حوصله سرو کنید</b><span>فنجان را گرم کنید و از عطر و رنگ نوشیدنی لذت ببرید.</span></li>
           </ol>
         </div>
@@ -810,9 +907,9 @@ h1{font-size:clamp(3rem,7vw,4.8rem);text-shadow:0 7px 24px rgba(21,59,43,.08)}
     <div class="ready-message" data-reveal>
       <div class="ready-message-copy"><span class="tea-kicker">پیام‌های آماده برای روبیکا</span><h3>سؤالتان را سریع‌تر بپرسید</h3><p>یکی از متن‌ها را کپی کنید؛ فقط نام محصول را جایگزین کنید.</p></div>
       <div class="ready-message-actions">
-        <button type="button" class="question-copy" data-copy-question="سلام، وقت بخیر. لطفاً موجودی امروزِ «نام محصول» را می‌فرمایید؟"><span>۱</span><b>استعلام موجودی</b><small>سلام، موجودی «نام محصول» را می‌فرمایید؟</small><i>کپی متن</i></button>
+        <button type="button" class="question-copy" data-copy-question="سلام، وقت بخیر. درباره‌ی «نام محصول» اطلاعات بیشتری می‌خواستم؟"><span>۱</span><b>پرسش درباره محصول</b><small>لطفاً درباره‌ی «نام محصول» راهنمایی می‌کنید؟</small><i>کپی متن</i></button>
         <button type="button" class="question-copy" data-copy-question="سلام، درباره‌ی ویژگی‌های «نام محصول» کمی بیشتر راهنمایی می‌کنید؟"><span>۲</span><b>پرسش درباره ویژگی‌ها</b><small>ویژگی‌های اصلی این محصول چیست؟</small><i>کپی متن</i></button>
-        <button type="button" class="question-copy" data-copy-question="سلام، رایحه یا طعم «نام محصول» چه ویژگی‌ای دارد؟"><span>۳</span><b>اطلاعات روی بسته</b><small>رایحه و طعم این محصول چگونه است؟</small><i>کپی متن</i></button>
+        <button type="button" class="question-copy" data-copy-question="سلام، رایحه یا طعم «نام محصول» چه ویژگی‌ای دارد؟"><span>۳</span><b>شناخت ویژگی‌ها</b><small>رایحه و طعم این محصول چگونه است؟</small><i>کپی متن</i></button>
       </div>
       <p class="copy-status" id="questionCopyStatus" role="status" aria-live="polite"></p>
     </div>
@@ -829,12 +926,12 @@ h1{font-size:clamp(3rem,7vw,4.8rem);text-shadow:0 7px 24px rgba(21,59,43,.08)}
           <h2 class="sec-title">چرا عطاری رازی؟</h2>
         </div>
         <p data-reveal style="--d:80ms">عطاری رازی در خیابان بهشتی قوچان، مجموعه‌ای از گیاهان، دمنوش‌ها، ادویه‌ها، روغن‌ها و فرآورده‌های طبیعی را گرد هم آورده است؛ انتخاب‌هایی برای دوست‌داران عطرهای گیاهی و طعم‌های اصیل.</p>
-        <p data-reveal style="--d:140ms">برای هر خرید، اول مشاوره می‌دهیم؛ چون باور داریم گیاهِ درست برای هر نفر فرق می‌کند. در روبیکا پیام بدهید یا حضوری بیایید — چای همیشه آماده است. 🍵</p>
+        <p data-reveal style="--d:140ms">برای آشنایی با ویژگی محصولات، می‌توانید از راه‌های ارتباطی با عطاری رازی در تماس باشید؛ چای همیشه آماده است. 🍵</p>
       </div>
       <div class="values">
         <div class="vcard" data-reveal style="--d:60ms">
           <span class="vic" style="background:#e4efe2;color:#276b49"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20C4 10 10 4 20 4c0 10-6 16-16 16z"/><path d="M4 20c5-5 9-9 13-13"/></svg></span>
-          <h3>تازگی و اصالت</h3><p>خریدِ کم‌حجم و گردش سریع قفسه‌ها؛ یعنی جنس تازه و خوش‌عطر به دست شما می‌رسد.</p>
+          <h3>تازگی و اصالت</h3><p>رسیدگی پیوسته به قفسه‌ها و انتخاب‌های سنجیده، بخشی از هویت عطاری رازی است.</p>
         </div>
         <div class="vcard" data-reveal style="--d:120ms">
           <span class="vic" style="background:#f7e8cd;color:#c98a12"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 4v-4H6a2 2 0 0 1-2-2z"/><path d="M8 9h8M8 12h5"/></svg></span>
@@ -871,17 +968,17 @@ h1{font-size:clamp(3rem,7vw,4.8rem);text-shadow:0 7px 24px rgba(21,59,43,.08)}
           <button type="button" class="btn btn-sm" data-copy-addr><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5h10"/></svg>کپی آدرس</button>
           <a class="btn btn-cream btn-sm js-map" href="#" target="_blank" rel="noopener"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6M20 4l-9 9"/></svg>مسیریابی با نقشه</a>
         </div>
-        <p class="visit-note">برای هماهنگی ساعتِ مراجعه، در روبیکا پیام بدهید.</p>
-        <h3 class="vcard-title"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 4v-4H6a2 2 0 0 1-2-2z"/><path fill="currentColor" stroke="none" d="M8 12.2 16.5 8l-3 7-1.6-2.6z"/></svg>مشاوره خرید در روبیکا</h3>
+        <p class="visit-note">برای پرسش و هماهنگی، از راه‌های ارتباطی روبیکا پیام بدهید.</p>
+        <h3 class="vcard-title"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 4v-4H6a2 2 0 0 1-2-2z"/><path fill="currentColor" stroke="none" d="M8 12.2 16.5 8l-3 7-1.6-2.6z"/></svg>ارتباط در روبیکا</h3>
         <div class="rrow">
           <span class="ravatar" style="background:linear-gradient(135deg,#35855c,#1d5238)">M</span>
-          <span class="rinfo"><small>مشاوره خرید ۱</small><bdi dir="ltr">@Mroshanaiii</bdi></span>
+          <span class="rinfo"><small>ارتباط ۱</small><bdi dir="ltr">@Mroshanaiii</bdi></span>
           <button type="button" class="btn btn-sm" data-rubika="Mroshanaiii"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 21 3l-7 17.5-3-7.5z"/><path d="M11 13 21 3"/></svg>باز کردن</button>
           <button type="button" class="rcp" data-copy-id="Mroshanaiii" aria-label="کپی آیدی"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5h10"/></svg></button>
         </div>
         <div class="rrow">
           <span class="ravatar" style="background:linear-gradient(135deg,#2b7a8c,#1d5238)">Z</span>
-          <span class="rinfo"><small>مشاوره خرید ۲</small><bdi dir="ltr">@Zakaryaeraziii</bdi></span>
+          <span class="rinfo"><small>ارتباط ۲</small><bdi dir="ltr">@Zakaryaeraziii</bdi></span>
           <button type="button" class="btn btn-sm" data-rubika="Zakaryaeraziii"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 21 3l-7 17.5-3-7.5z"/><path d="M11 13 21 3"/></svg>باز کردن</button>
           <button type="button" class="rcp" data-copy-id="Zakaryaeraziii" aria-label="کپی آیدی"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5h10"/></svg></button>
         </div>
@@ -958,26 +1055,32 @@ h1{font-size:clamp(3rem,7vw,4.8rem);text-shadow:0 7px 24px rgba(21,59,43,.08)}
 </footer>
 
 <!-- ═════════ شناور مشاوره ═════════ -->
+<nav class="mobile-dock" aria-label="دسترسی سریع">
+<a href="#home" data-scroll="#home" aria-label="خانه"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>خانه</span></a>
+<a href="#catalog" data-scroll="#catalog" aria-label="ویترین محصولات"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v15H4zM8 5V3h8v2M8 9h8M8 13h5"/></svg><span>ویترین</span></a>
+<a href="#tea-house" data-scroll="#tea-house" aria-label="چایخانه رازی"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v7a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h2a3 3 0 0 1 0 6h-2M8 3c0 1 1 1 1 2M13 2c0 1 1 1 1 2"/></svg><span>چایخانه</span></a>
+<a href="#visit" data-scroll="#visit" aria-label="نشانی عطاری"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>نشانی</span></a>
+</nav>
 <div class="fabwrap" id="fabWrap">
-  <div class="pop" id="pop" role="dialog" aria-label="مشاوره خرید در روبیکا">
-    <h4><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 4v-4H6a2 2 0 0 1-2-2z"/><path fill="currentColor" stroke="none" d="M8 12.2 16.5 8l-3 7-1.6-2.6z"/></svg>مشاوره خرید در روبیکا</h4>
+  <div class="pop" id="pop" role="dialog" aria-label="ارتباط در روبیکا">
+    <h4><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 4v-4H6a2 2 0 0 1-2-2z"/><path fill="currentColor" stroke="none" d="M8 12.2 16.5 8l-3 7-1.6-2.6z"/></svg>ارتباط در روبیکا</h4>
     <p class="pnote">روی «باز کردن» بزنید تا مستقیم وارد اپ روبیکا شوید.</p>
     <div class="rrow">
       <span class="ravatar" style="background:linear-gradient(135deg,#35855c,#1d5238)">M</span>
-      <span class="rinfo"><small>مشاوره خرید ۱</small><bdi dir="ltr">@Mroshanaiii</bdi></span>
+      <span class="rinfo"><small>ارتباط ۱</small><bdi dir="ltr">@Mroshanaiii</bdi></span>
       <button type="button" class="btn btn-sm" data-rubika="Mroshanaiii">باز کردن</button>
       <button type="button" class="rcp" data-copy-id="Mroshanaiii" aria-label="کپی آیدی"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5h10"/></svg></button>
     </div>
     <div class="rrow">
       <span class="ravatar" style="background:linear-gradient(135deg,#2b7a8c,#1d5238)">Z</span>
-      <span class="rinfo"><small>مشاوره خرید ۲</small><bdi dir="ltr">@Zakaryaeraziii</bdi></span>
+      <span class="rinfo"><small>ارتباط ۲</small><bdi dir="ltr">@Zakaryaeraziii</bdi></span>
       <button type="button" class="btn btn-sm" data-rubika="Zakaryaeraziii">باز کردن</button>
       <button type="button" class="rcp" data-copy-id="Zakaryaeraziii" aria-label="کپی آیدی"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5h10"/></svg></button>
     </div>
     <p class="pfine">اگر اپ باز نشد، آیدی خودکار کپی می‌شود؛ در روبیکا جست‌وجو کنید.</p>
   </div>
   <button type="button" id="backtop" data-scroll="#home" aria-label="بازگشت به بالا"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14l6-6 6 6"/></svg></button>
-  <button type="button" id="fab" aria-label="مشاوره خرید در روبیکا" aria-expanded="false">
+  <button type="button" id="fab" aria-label="ارتباط در روبیکا" aria-expanded="false">
     <span class="fab-open"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 4v-4H6a2 2 0 0 1-2-2z"/><path fill="currentColor" stroke="none" d="M8 12.2 16.5 8l-3 7-1.6-2.6z"/></svg></span>
     <span class="fab-close" hidden><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></span>
   </button>
@@ -1356,7 +1459,7 @@ function cardHTML(pp,idx){
   return '<article class="card" data-open="'+pp.id+'" data-reveal style="--d:'+Math.min(idx,10)*40+'ms" role="button" tabindex="0" aria-label="'+pp.name+' — جزئیات و مشاوره">'
     +'<div class="card-art" style="background:'+artBg(pp)+'">'+artSVG(pp)+photoHTML(pp)+badge
     +(pp.feat?'<span class="badge-feat">'+icon('star',11)+'پیشنهاد عطار</span>':'')
-    +'<span class="stock"><i></i>موجود</span><span class="glare"></span></div>'
+    +'<span class="glare"></span></div>'
     +'<div class="card-body"><h3 class="card-name">'+pp.name+'</h3><p class="card-short">'+safeCardCaption(pp)+'</p>'
     +'<div class="card-tags">'+tags+'</div>'
     +'<span class="card-cta">جزئیات و مشاوره '+icon('arrow',14)+'</span></div></article>';
@@ -1648,7 +1751,7 @@ var mapURL='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent
 $$('.js-map').forEach(function(a){a.href=mapURL;});
 $('#statProducts').setAttribute('data-n',AVAIL.length);
 $('#statCats').setAttribute('data-n',Object.keys(CATS).length);
-$('#capCount').textContent=faNum(AVAIL.length)+' قلم موجود';
+$('#capCount').textContent=faNum(AVAIL.length)+' محصول در ویترین';
 buildChips();buildNeeds();buildTicker();render();
 $$('[data-reveal]').forEach(reveal);
 onScrollFrame();
