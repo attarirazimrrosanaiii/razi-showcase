@@ -566,7 +566,7 @@ h1{font-size:clamp(3rem,7vw,4.8rem);text-shadow:0 7px 24px rgba(21,59,43,.08)}
 
 /* RAZI BOTANICAL — editorial identity */
 :root{--green-900:#102a21;--green-800:#173d30;--green-700:#245541;--green-600:#326d53;--green-500:#4d8768;--cream:#f3eddf;--cream-2:#e7deca;--paper:#faf8f1;--card:#fffdf7;--ink:#202b24;--ink-2:#5c655c;--ink-3:#858b7e;--saffron:#c69b58;--saffron-2:#a77a3e;--saffron-soft:#f0dfbd;--pom:#a65d50;--rose:#a46e78;--teal:#507b78;--shadow:0 14px 38px rgba(23,45,33,.10);--rad:20px}
-body{font-family:'Vazirmatn','Segoe UI',Tahoma,sans-serif;color:var(--ink);background:var(--paper);background-image:radial-gradient(ellipse at 6% 8%,rgba(198,155,88,.09),transparent 34%),radial-gradient(ellipse at 94% 34%,rgba(50,109,83,.055),transparent 30%)}
+body{font-family:'Vazirmatn','Segoe UI',Tahoma,sans-serif;color:var(--ink);background-color:var(--paper);background-image:linear-gradient(rgba(250,248,241,.32),rgba(250,248,241,.40)),url('assets/products/tea-ritual.webp');background-size:cover,cover;background-position:center center,center center;background-repeat:no-repeat,no-repeat;background-attachment:fixed,fixed}
 h1,.sec-title,.hero-tag,.tea-letter h3,.ritual-copy h3,.ready-message h3,.brand-t b,.fbrand b{font-family:'Noto Naskh Arabic','Vazirmatn',serif;letter-spacing:-.025em}
 .wrap{max-width:1240px;padding-left:26px;padding-right:26px}
 @media(max-width:640px){.wrap{padding-left:17px;padding-right:17px}}
@@ -577,7 +577,7 @@ h1,.sec-title,.hero-tag,.tea-letter h3,.ritual-copy h3,.ready-message h3,.brand-
 .btn{background:var(--green-800);border:1px solid var(--green-800);color:#fffdf7;box-shadow:0 7px 18px rgba(23,61,48,.16);border-radius:13px}
 .btn:hover{background:var(--green-700);box-shadow:0 9px 22px rgba(23,61,48,.2)}.btn-ghost{background:transparent;color:var(--green-800);border:1px solid rgba(36,85,65,.34);box-shadow:none}.btn-ghost:hover{background:#edf1e9;box-shadow:none}
 .menu{background:#fbf9f2;border-color:rgba(167,122,62,.22);box-shadow:0 18px 32px rgba(16,42,33,.12)}.mlink{border-bottom-color:rgba(167,122,62,.15)}
-.hero{padding:calc(var(--nav-h) + 54px) 0 64px;background:linear-gradient(115deg,rgba(250,248,241,.98),rgba(243,237,223,.83));border-bottom:1px solid rgba(167,122,62,.16);overflow:hidden;position:relative}
+.hero{padding:calc(var(--nav-h) + 54px) 0 64px;background:linear-gradient(115deg,rgba(250,248,241,.80),rgba(243,237,223,.70));border-bottom:1px solid rgba(167,122,62,.16);overflow:hidden;position:relative}
 .hero::after{content:"";position:absolute;left:-130px;bottom:-210px;width:440px;height:440px;border:1px solid rgba(167,122,62,.18);border-radius:50%;pointer-events:none}
 .hero-grid{display:grid!important;grid-template-columns:minmax(0,1.02fr) minmax(330px,.88fr);gap:clamp(28px,5vw,72px);align-items:center}
 .hero-txt{max-width:none;margin:0;padding:0!important;position:relative;z-index:2}.hero-art-col{display:block!important;min-width:0;position:relative;z-index:1}
@@ -612,18 +612,18 @@ h1 .grad{background:linear-gradient(110deg,#a7783d,#d4ae70 55%,#8b6941);-webkit-
 .card-body{padding:14px 15px 15px}.card-name{font-family:'Noto Naskh Arabic','Vazirmatn',serif;font-size:1.08rem;font-weight:800;color:var(--green-900);line-height:1.55}
 .card-short{font-size:.78rem;line-height:1.9;color:#6b756c;margin:4px 0 10px;min-height:2.8em}.card-tags{gap:4px;margin-bottom:10px}
 .tag{background:#f0f2eb;color:#687768;margin:0;padding:3px 8px;font-size:.63rem}.card-cta{font-size:.77rem;color:var(--green-700)}
-.tea-house{background:linear-gradient(180deg,#f3eddf,#f8f5eb)}.tea-letter,.tea-ritual-card{border-color:rgba(167,122,62,.20);border-radius:23px;box-shadow:0 12px 32px rgba(23,45,33,.07)}
+.tea-house{background:linear-gradient(180deg,rgba(243,237,223,.82),rgba(248,245,235,.82))}.tea-letter,.tea-ritual-card{border-color:rgba(167,122,62,.20);border-radius:23px;box-shadow:0 12px 32px rgba(23,45,33,.07)}
 .tea-letter{background:linear-gradient(145deg,#fffdf7,#f2ead9);padding:38px}.tea-letter::after{border-color:rgba(167,122,62,.2)}
 .tea-letter h3,.ritual-copy h3{font-family:'Noto Naskh Arabic','Vazirmatn',serif;font-size:1.8rem;color:var(--green-900)}
 .taste-note{background:rgba(255,253,247,.76);border-color:rgba(167,122,62,.16)}.taste-note b{color:var(--green-900)}
 .tea-ritual-card{background:#183b2e;color:#f8f3e8}.tea-ritual-card::before{opacity:.1}.ritual-copy h3{color:#f4e8cf}
 .ritual-copy ol li b{color:#f0dfbd}.ritual-copy ol li span,.ritual-foot{color:rgba(255,253,247,.72)}
 .tea-quote{margin-top:28px;color:#8b6c3f}.tea-quote p{font-family:'Noto Naskh Arabic','Vazirmatn',serif;color:var(--green-800);font-size:1.2rem}
-.faq{background:#faf8f1}.faq-item{border-radius:14px;border-color:#e5e2d7;box-shadow:none}.faq-item[open]{border-color:#c9b38d;box-shadow:0 8px 20px rgba(23,45,33,.055)}
+.faq{background:rgba(250,248,241,.82)}.faq-item{border-radius:14px;border-color:#e5e2d7;box-shadow:none}.faq-item[open]{border-color:#c9b38d;box-shadow:0 8px 20px rgba(23,45,33,.055)}
 .faq-item summary{color:var(--green-900);font-size:.87rem}.faq-item summary i{background:#eee7d8;color:#947140}
 .ready-message{border-color:rgba(167,122,62,.2);background:linear-gradient(125deg,#f1eadb,#fffdf7);border-radius:19px}.question-copy{border-color:#e4e0d5;background:#fffdf9}
 .question-copy:hover{transform:translateY(-2px);box-shadow:0 7px 16px rgba(23,45,33,.06)}
-.about{background:linear-gradient(145deg,#f2eddf,#faf8f1)}.vcard{border-radius:16px;border-color:#e5e1d6;box-shadow:0 5px 18px rgba(23,45,33,.04)}
+.about{background:linear-gradient(145deg,rgba(242,237,223,.84),rgba(250,248,241,.82))}.vcard{border-radius:16px;border-color:#e5e1d6;box-shadow:0 5px 18px rgba(23,45,33,.04)}
 .vcard h3{font-family:'Noto Naskh Arabic','Vazirmatn',serif;color:var(--green-900);font-size:1.12rem}
 .visit{background:linear-gradient(145deg,#112c22,#1c4635)}.visit .sec-title{color:#fff9ee}.visit .sec-lead{color:rgba(255,249,238,.74)}
 .visit-card,.map-card{border-color:rgba(240,223,189,.16);border-radius:19px;background:rgba(255,255,255,.045);box-shadow:none}
