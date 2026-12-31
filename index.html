@@ -660,6 +660,11 @@ footer{background:#102a21}footer .foot-grid{padding-top:44px}footer .fcol h4{fon
 .lowfx .tea-hero-photo,.lowfx .steam-wisp,.lowfx .cup-steam,.lowfx .ticker-track{animation:none!important}
 .lowfx .nav,.lowfx .card,.lowfx .btn{transition:none!important}
 
+
+.brand-logo{display:block;width:54px;height:54px;object-fit:contain;flex-shrink:0;margin-left:10px}
+.footer-logo{display:block;width:78px;height:78px;object-fit:contain;margin:0 0 12px}
+.fbrand{display:flex;align-items:center;gap:12px}.fbrand .footer-logo{margin:0}
+@media(max-width:640px){.brand-logo{width:46px;height:46px}.footer-logo{width:68px;height:68px}}
 </style>
 </head>
 <body>
@@ -671,7 +676,7 @@ footer{background:#102a21}footer .foot-grid{padding-top:44px}footer .fcol h4{fon
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="brand" href="#home" data-scroll="#home" aria-label="عطاری رازی — بالای صفحه">
-      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#17402c"/><path d="M10 18h20q-2 10-10 10q-8 0-10-10z" fill="#f6efdf"/><path d="M24 8L17 17" stroke="#e9a825" stroke-width="3.5" stroke-linecap="round"/><path d="M14 14q4-6 9-4q-2 6-9 4z" fill="#35855c"/></svg>
+      <img class="brand-logo" src="assets/brand/razi-logo.svg" alt="لوگوی عطاری رازی" width="56" height="56" decoding="async">
       <span class="brand-t"><b>عطاری رازی</b><span>قوچان • ویترین طبیعت</span></span>
     </a>
     <nav class="nlinks" aria-label="بخش‌های سایت">
@@ -966,8 +971,7 @@ footer{background:#102a21}footer .foot-grid{padding-top:44px}footer .fcol h4{fon
         <div class="addr-line"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5"/></svg>روبه‌روی مجتمع تجاری انتظام — عطاری رازی</div>
         <div class="addr-btns">
           <button type="button" class="btn btn-sm" data-copy-addr><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5h10"/></svg>کپی آدرس</button>
-          <a class="btn btn-cream btn-sm js-map" href="#" target="_blank" rel="noopener"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6M20 4l-9 9"/></svg>مسیریابی با نقشه</a>
-        </div>
+          </div>
         <p class="visit-note">برای پرسش و هماهنگی، از راه‌های ارتباطی روبیکا پیام بدهید.</p>
         <h3 class="vcard-title"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 4v-4H6a2 2 0 0 1-2-2z"/><path fill="currentColor" stroke="none" d="M8 12.2 16.5 8l-3 7-1.6-2.6z"/></svg>ارتباط در روبیکا</h3>
         <div class="rrow">
@@ -1024,7 +1028,7 @@ footer{background:#102a21}footer .foot-grid{padding-top:44px}footer .fcol h4{fon
     <div class="foot-grid">
       <div class="fcol">
         <div class="fbrand">
-          <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#f6efdf"/><path d="M10 18h20q-2 10-10 10q-8 0-10-10z" fill="#17402c"/><path d="M24 8L17 17" stroke="#e9a825" stroke-width="3.5" stroke-linecap="round"/><path d="M14 14q4-6 9-4q-2 6-9 4z" fill="#35855c"/></svg>
+          <img class="footer-logo" src="assets/brand/razi-logo.svg" alt="لوگوی عطاری رازی" width="76" height="76" loading="lazy" decoding="async">
           <b>عطاری رازی</b>
         </div>
         <p>گیاهان، دمنوش‌ها و فرآورده‌های طبیعی عطاری رازی در قوچان؛ برای آشنایی بیشتر با ما در ارتباط باشید.</p>
@@ -1043,13 +1047,12 @@ footer{background:#102a21}footer .foot-grid{padding-top:44px}footer .fcol h4{fon
       <div class="fcol">
         <h4>مراجعه حضوری</h4>
         <p>قوچان، خیابان بهشتی، چهارراه اول،<br>روبه‌روی مجتمع تجاری انتظام — عطاری رازی</p>
-        <a href="#" class="js-map" target="_blank" rel="noopener">🗺 مسیریابی با نقشه</a>
         <a href="#" data-copy-addr onclick="return false">📋 کپی آدرس</a>
       </div>
     </div>
     <div class="foot-bar">
       <div><span>© ۱۴۰۵ عطاری رازی — قوچان</span></div>
-      <span>ساخته‌شده با 🌿 برای اهالی قوچان</span>
+      
     </div>
   </div>
 </footer>
@@ -1749,8 +1752,6 @@ if('IntersectionObserver' in window){
 }
 
 /* ───────── راه‌اندازی ───────── */
-var mapURL='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(SHOP.mapQuery);
-$$('.js-map').forEach(function(a){a.href=mapURL;});
 $('#statProducts').setAttribute('data-n',AVAIL.length);
 $('#statCats').setAttribute('data-n',Object.keys(CATS).length);
 $('#capCount').textContent=faNum(AVAIL.length)+' محصول در ویترین';
