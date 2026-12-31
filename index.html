@@ -935,7 +935,7 @@ footer{background:#102a21}footer .foot-grid{padding-top:44px}footer .fcol h4{fon
         </div>
         <div class="vcard" data-reveal style="--d:120ms">
           <span class="vic" style="background:#f7e8cd;color:#c98a12"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 4v-4H6a2 2 0 0 1-2-2z"/><path d="M8 9h8M8 12h5"/></svg></span>
-          <h3>مشاوره صادقانه</h3><p>اگر قلمی مناسب شما نباشد، رو در رو می‌گوییم؛ هیچ فروشی مهم‌تر از اعتماد نیست.</p>
+          <h3>مشاوره صادقانه</h3><p>اگر قلمی مناسب شما نباشد، رو در رو می‌گوییم؛ اعتماد، مهم‌تر از هر چیز است.</p>
         </div>
         <div class="vcard" data-reveal style="--d:180ms">
           <span class="vic" style="background:#ddeef2;color:#2b7a8c"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span>
@@ -1438,6 +1438,8 @@ function safeProductDescription(pp){
     .replace(/وزن[^.؛]*[.؛]?/g,'')
     .replace(/موجودی[^.؛]*[.؛]?/g,'')
     .replace(/در فهرست (?:محصولات|گروه)[^.؛]*[.؛]?/g,'')
+    .replace(/[^.؛]*(?:فروشنده|فروشگاه|برای خرید|هنگام خرید|قابل استعلام)[^.؛]*[.؛]?/g,'')
+    .replace(/[^.؛]*(?:طریقه مصرف|روش مصرف|دستور مصرف|بسته[\u200c ]?بندی|وزن دقیق)[^.؛]*[.؛]?/g,'')
     .trim();
   return raw&&!hasMedicalClaim(raw)?raw:neutralCategoryProperty(pp);
 }
