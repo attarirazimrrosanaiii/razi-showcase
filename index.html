@@ -702,10 +702,10 @@ footer{background:#102a21}footer .foot-grid{padding-top:44px}footer .fcol h4{fon
 .tea-carousel-heading{font-family:'Noto Naskh Arabic','Vazirmatn',serif;font-size:1.42rem;line-height:1.6;color:#fff6e4;margin:10px 0 2px}
 .tea-carousel-intro{font-size:.78rem;line-height:1.9;color:rgba(255,248,233,.72)}
 .tea-carousel-stage{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;gap:10px;align-items:center;margin:17px 0 13px}
-.tea-carousel-photo{background-image:url('https://images.pexels.com/photos/7383502/pexels-photo-7383502.jpeg?auto=compress&cs=tinysrgb&w=900');width:100%;aspect-ratio:1.45/1;min-height:180px;max-height:255px;border:5px solid rgba(255,248,233,.86);border-radius:19px;background-size:cover;background-position:center;background-repeat:no-repeat;background-color:#e8ddc8;box-shadow:0 12px 28px rgba(0,0,0,.22);transition:opacity .18s ease,transform .18s ease}
+.tea-carousel-photo{display:block;width:100%;height:clamp(180px,34vw,255px);min-height:180px;max-height:255px;aspect-ratio:1.45/1;object-fit:cover;border:5px solid rgba(255,248,233,.86);border-radius:19px;background-color:#e8ddc8;box-shadow:0 12px 28px rgba(0,0,0,.22);transition:opacity .18s ease,transform .18s ease}
 .tea-arrow{width:42px;height:42px;border-radius:50%;border:1px solid rgba(244,222,176,.45);background:#f2d99e;color:#173c2b;font-size:2rem;line-height:1;display:grid;place-items:center;cursor:pointer;box-shadow:0 5px 13px rgba(0,0,0,.14);transition:transform .18s ease,background .18s ease}
 .tea-arrow:hover{transform:scale(1.07);background:#fff0c9}
-.tea-photo-credit{display:block;width:max-content;max-width:100%;margin:-4px auto 12px;color:rgba(255,248,233,.6);font-size:.66rem;text-decoration:underline;text-underline-offset:3px;transition:color .2s ease}.tea-photo-credit:hover{color:#f4d99d}
+
 .tea-carousel-copy{text-align:center}
 .tea-carousel-copy h4{font-family:'Noto Naskh Arabic','Vazirmatn',serif;font-size:1.55rem;color:#f4d99d;margin:3px 0 5px}
 .tea-carousel-copy>p{font-size:.86rem;line-height:2;color:rgba(255,248,233,.82);max-width:42ch;margin:0 auto}
@@ -921,10 +921,9 @@ footer{background:#102a21}footer .foot-grid{padding-top:44px}footer .fcol h4{fon
         <p class="tea-carousel-intro">با فلش‌ها میان دمنوش‌ها حرکت کنید و تصویر و ویژگی هرکدام را ببینید.</p>
         <div class="tea-carousel-stage">
           <button type="button" class="tea-arrow tea-prev" id="teaPrev" aria-label="دمنوش قبلی">‹</button>
-          <div class="tea-carousel-photo pos-00" id="teaCarouselPhoto" role="img" aria-label="تصویر دمنوش بابونه"></div>
+          <img class="tea-carousel-photo" id="teaCarouselPhoto" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Loose_chamomile_tea.jpg/960px-Loose_chamomile_tea.jpg" alt="تصویر دمنوش بابونه" loading="lazy" decoding="async">
           <button type="button" class="tea-arrow tea-next" id="teaNext" aria-label="دمنوش بعدی">›</button>
         </div>
-        <a class="tea-photo-credit" id="teaPhotoCredit" href="https://www.pexels.com/photo/chamomile-flowers-in-an-herbal-tea-7383502/" target="_blank" rel="noopener noreferrer">منبع تصویر: Pexels</a>
         <div class="tea-carousel-copy" aria-live="polite" aria-atomic="true">
           <h4 id="teaCarouselTitle">بابونه</h4>
           <p id="teaCarouselText">رایحه‌ای گلی و ملایم با رنگی طلایی؛ انتخابی خوش‌عطر برای دوست‌داران دمنوش‌های لطیف.</p>
@@ -1876,15 +1875,15 @@ setTimeout(function(){
   var root=document.getElementById('teaCarousel');
   if(!root)return;
   var items=[
-    {name:'بابونه',text:'رایحه‌ای گلی و ملایم با رنگی طلایی؛ انتخابی خوش‌عطر برای دوست‌داران دمنوش‌های لطیف.',taste:'گلی، ملایم و لطیف',image:'https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/camomile_tea.jpg',source:'https://www.snapcalorie.com/nutrition/camomile_tea_nutrition.html',sourceName:'SnapCalorie'},
-    {name:'گل گاوزبان',text:'فنجانی با رنگ سرخ و عطر گل‌دار؛ طعمی گیاهی و آشنا برای علاقه‌مندان دمنوش‌های سنتی.',taste:'گل‌دار، گیاهی و خوش‌رنگ',image:'https://static.wixstatic.com/media/eb1eeb_913c1a78862b4196866317c4069f676a~mv2.jpg/v1/fit/w_900%2Ch_900%2Cq_90/file.jpg',source:'https://www.gilnar.com/product-page/borage',sourceName:'Gilnar'},
-    {name:'آویشن',text:'عطری نافذ و گیاهی با طعمی گرم و کمی تند؛ از رایحه‌های پررنگ و آشنای گیاهان معطر.',taste:'گیاهی، گرم و معطر',image:'https://juesar.com/wp-content/uploads/2021/07/tienda-de-productos-saludables-productos-org%C3%A1nicos-Superfoods-tienda-naturista-laboratorio-vinagres-de-fruta-org%C3%A1nica-te-de-tomillo-1.jpg',source:'https://juesar.com/te-de-tomillo/',sourceName:'Juesar'},
-    {name:'کاکوتی',text:'گیاهی خوش‌عطر با رایحه‌ای کوهستانی و طعمی گیاهی؛ برای کسانی که دمنوش‌های معطر را می‌پسندند.',taste:'گیاهی، معطر و کمی تند',image:'https://shp.aradbranding.com/images/2025/10/1761752173_1660390217.jpg',source:'https://shp.aradbranding.com/frosh-oyzhh-dmnosh-kakoty-kohy-arganyk-aatr-kohstan-dr-hr-fngan-1',sourceName:'Arad Branding'},
-    {name:'به‌لیمو',text:'عطر روشن و مرکباتی با لطافتی دلنشین؛ انتخابی محبوب برای دوست‌داران رایحه‌های لیمویی.',taste:'مرکباتی، لطیف و خوش‌بو',image:'https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/blogs/2147582967/images/d2122e-1632-825a-36-1685027fb575_3-herbal-smoothies-10-710x473.webp',source:'https://www.learningherbs.com/blog/herbal-smoothies',sourceName:'LearningHerbs'},
-    {name:'نعنا',text:'رایحه‌ای خنک و تازه با طعمی شفاف و آشنا؛ از انتخاب‌های پرطرفدار چایخانه.',taste:'خنک، تازه و نعناعی',image:'https://cdn.qrmenu.com/friends-prague/mydop-images/img4dbbe7b4-0261-4068-8be7-c6ae3d671e46.webp',source:'https://qrmenu.com/menus/friends-prague/teple-napoje-hot-drinks/',sourceName:'Friends Prague'},
-    {name:'پونه',text:'رایحه‌ای سبز و نعناعی با طعمی مشخص و تازه؛ از عطرهای آشنای گیاهان معطر.',taste:'نعناعی، تازه و نافذ',image:'https://www.zengardentr.com/shop/ir/87/myassets/products/127/pennyroyal-nane-tohumu-mentha-pulegium-3.jpg?revision=1714394074',source:'https://www.zengardentr.com/urun/mint-pennyroyal-yarpuz-tohumu',sourceName:'Zengarden'},
-    {name:'چای میوه‌ای',text:'ترکیبی رنگارنگ با حال‌وهوای میوه‌های خشک و رنگی دلنشین؛ طعمی میوه‌ای و چندلایه.',taste:'میوه‌ای، ملس و خوش‌رنگ',image:'https://www.torrefacto.ru/upload/medialibrary/14d/9k6bsqi4nal6b9a2csp78uc6is1xypr7.png',source:'https://www.torrefacto.ru/blog/tea-with-berries/',sourceName:'Torrefacto'},
-    {name:'چای سبز',text:'رنگی سبز و طلایی با طعمی گیاهی و کمی گس؛ انتخابی کلاسیک برای دوست‌داران چای سبک.',taste:'گیاهی، لطیف و کمی گس',image:'https://schrotundkorn.de/imager/artikel/2025/02/Bio-Wissen-Gruen-Tee/4397438/gruentee_0f824c41472a9672a14b9eaf84980332.webp',source:'https://schrotundkorn.de/essen/tee-trinken',sourceName:'Schrot & Korn'}
+    {name:'بابونه',text:'رایحه‌ای گلی و ملایم با رنگی طلایی؛ انتخابی خوش‌عطر برای دوست‌داران دمنوش‌های لطیف.',taste:'گلی، ملایم و لطیف',image:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Loose_chamomile_tea.jpg/960px-Loose_chamomile_tea.jpg'},
+    {name:'گل گاوزبان',text:'فنجانی با رنگ سرخ و عطر گل‌دار؛ طعمی گیاهی و آشنا برای علاقه‌مندان دمنوش‌های سنتی.',taste:'گل‌دار، گیاهی و خوش‌رنگ',image:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Herbal_tea_for_relaxation.jpg/960px-Herbal_tea_for_relaxation.jpg'},
+    {name:'آویشن',text:'عطری نافذ و گیاهی با طعمی گرم و کمی تند؛ از رایحه‌های پررنگ و آشنای گیاهان معطر.',taste:'گیاهی، گرم و معطر',image:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/CommonThyme.jpg/960px-CommonThyme.jpg'},
+    {name:'کاکوتی',text:'گیاهی خوش‌عطر با رایحه‌ای کوهستانی و طعمی گیاهی؛ برای کسانی که دمنوش‌های معطر را می‌پسندند.',taste:'گیاهی، معطر و کمی تند',image:'https://commons.wikimedia.org/wiki/Special:Redirect/file/Ziziphora_pedicellata.jpg'},
+    {name:'به‌لیمو',text:'عطر روشن و مرکباتی با لطافتی دلنشین؛ انتخابی محبوب برای دوست‌داران رایحه‌های لیمویی.',taste:'مرکباتی، لطیف و خوش‌بو',image:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Zitronenverbene.jpg/960px-Zitronenverbene.jpg'},
+    {name:'نعنا',text:'رایحه‌ای خنک و تازه با طعمی شفاف و آشنا؛ از انتخاب‌های پرطرفدار چایخانه.',taste:'خنک، تازه و نعناعی',image:'https://upload.wikimedia.org/wikipedia/commons/e/e2/Mint-tea.jpg'},
+    {name:'پونه',text:'رایحه‌ای سبز و نعناعی با طعمی مشخص و تازه؛ از عطرهای آشنای گیاهان معطر.',taste:'نعناعی، تازه و نافذ',image:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Mentha_Pulegium_9.jpg/960px-Mentha_Pulegium_9.jpg'},
+    {name:'چای میوه‌ای',text:'ترکیبی رنگارنگ با حال‌وهوای میوه‌های خشک و رنگی دلنشین؛ طعمی میوه‌ای و چندلایه.',taste:'میوه‌ای، ملس و خوش‌رنگ',image:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Dried_fruit_tea.jpg/960px-Dried_fruit_tea.jpg'},
+    {name:'چای سبز',text:'رنگی سبز و طلایی با طعمی گیاهی و کمی گس؛ انتخابی کلاسیک برای دوست‌داران چای سبک.',taste:'گیاهی، لطیف و کمی گس',image:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Green_tea.jpg/960px-Green_tea.jpg'}
   ]
   var index=0,photo=root.querySelector('#teaCarouselPhoto'),title=root.querySelector('#teaCarouselTitle'),desc=root.querySelector('#teaCarouselText'),taste=root.querySelector('#teaCarouselTaste'),count=root.querySelector('#teaCarouselCount');
   var dots=Array.prototype.slice.call(root.querySelectorAll('[data-tea-index]'));
@@ -1893,11 +1892,8 @@ setTimeout(function(){
     index=(next+items.length)%items.length;
     var item=items[index];
     photo.className='tea-carousel-photo';
-    photo.style.backgroundImage='url("'+item.image+'")';
-    photo.style.backgroundPosition='center';
-    photo.setAttribute('aria-label','تصویر دمنوش '+item.name);
-    var credit=root.querySelector('#teaPhotoCredit');
-    if(credit){credit.href=item.source;credit.textContent='منبع تصویر: '+item.sourceName;}
+    if(photo.getAttribute('src')!==item.image)photo.src=item.image;
+    photo.alt='تصویر '+item.name;
     title.textContent=item.name;desc.textContent=item.text;taste.textContent=item.taste;
     count.textContent=fa(index+1)+' از ۹';
     dots.forEach(function(dot,i){var active=i===index;dot.classList.toggle('active',active);dot.setAttribute('aria-pressed',active?'true':'false');});
