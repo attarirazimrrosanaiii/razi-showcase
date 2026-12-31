@@ -1365,7 +1365,7 @@ function render(keepLimit){
   if(!keepLimit||key!==lastFilterKey)shownLimit=24;
   lastFilterKey=key;
   var list=applyFilters(),shown=list.slice(0,shownLimit);
-  if(io)$('.card',grid).forEach(function(el){io.unobserve(el);});
+  if(io)$$('.card',grid).forEach(function(el){io.unobserve(el);});
   grid.innerHTML=shown.map(cardHTML).join('');
   grid.hidden=list.length===0;empty.hidden=list.length>0;
   loadMoreWrap.hidden=shown.length>=list.length;
@@ -1373,9 +1373,9 @@ function render(keepLimit){
   resultCount.textContent=faNum(list.length)+' قلم پیدا شد';
   var active=!!(state.q||state.cat!=='all'||state.tag);
   resetBtn.hidden=!active;
-  $('#catRow .chip').forEach(function(ch){ch.classList.toggle('act',ch.getAttribute('data-cat')===state.cat);});
-  $('#needRow .need').forEach(function(ch){ch.classList.toggle('act',ch.getAttribute('data-need')===state.tag);});
-  $('.card',grid).forEach(function(el){reveal(el);if(tiltOK())attachTilt(el);});
+  $$('#catRow .chip').forEach(function(ch){ch.classList.toggle('act',ch.getAttribute('data-cat')===state.cat);});
+  $$('#needRow .need').forEach(function(ch){ch.classList.toggle('act',ch.getAttribute('data-need')===state.tag);});
+  $$('.card',grid).forEach(function(el){reveal(el);if(tiltOK())attachTilt(el);});
 }
 function resetFilters(){state.q='';state.cat='all';state.tag=null;searchInput.value='';clearSearch.hidden=true;render();}
 
