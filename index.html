@@ -517,11 +517,6 @@ h1{font-size:clamp(3rem,7vw,4.8rem);text-shadow:0 7px 24px rgba(21,59,43,.08)}
 .tea-option:hover{border-color:#b78b42;transform:translateY(-2px)}
 .tea-option.active{border-color:#b78b42;background:#f5ead1;box-shadow:inset 0 0 0 1px rgba(183,139,66,.25)}
 .tea-option b{font-size:.83rem;color:var(--green-800);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tea-thumb,.tea-detail-image{background-image:url('assets/tea/tea-selector.webp');background-size:300% 300%;background-repeat:no-repeat;background-color:#e8ddc8}
-.tea-thumb{width:54px;height:54px;flex:0 0 54px;border-radius:10px;box-shadow:0 2px 8px rgba(35,27,17,.12)}
-.pos-00{background-position:0% 0%}.pos-50-00{background-position:50% 0%}.pos-100-00{background-position:100% 0%}
-.pos-00-50{background-position:0% 50%}.pos-50-50{background-position:50% 50%}.pos-100-50{background-position:100% 50%}
-.pos-00-100{background-position:0% 100%}.pos-50-100{background-position:50% 100%}.pos-100-100{background-position:100% 100%}
 .tea-detail{display:grid;grid-template-columns: minmax(115px,.82fr) minmax(0,1.18fr);gap:15px;align-items:center;padding:14px;border-radius:18px;background:#173c2b;color:#f8f0df;min-height:210px}
 .tea-detail-image{width:100%;height:100%;min-height:185px;border-radius:13px;background-size:300% 300%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15)}
 .tea-detail-copy h4{font-size:1.45rem;color:#f6d994;margin:3px 0 5px}
@@ -707,9 +702,10 @@ footer{background:#102a21}footer .foot-grid{padding-top:44px}footer .fcol h4{fon
 .tea-carousel-heading{font-family:'Noto Naskh Arabic','Vazirmatn',serif;font-size:1.42rem;line-height:1.6;color:#fff6e4;margin:10px 0 2px}
 .tea-carousel-intro{font-size:.78rem;line-height:1.9;color:rgba(255,248,233,.72)}
 .tea-carousel-stage{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;gap:10px;align-items:center;margin:17px 0 13px}
-.tea-carousel-photo{background-image:url('assets/tea/tea-selector.webp');width:100%;aspect-ratio:1.45/1;min-height:180px;max-height:255px;border:5px solid rgba(255,248,233,.86);border-radius:19px;background-size:300% 300%;background-repeat:no-repeat;background-color:#e8ddc8;box-shadow:0 12px 28px rgba(0,0,0,.22);transition:opacity .18s ease,transform .18s ease}
+.tea-carousel-photo{background-image:url('https://images.pexels.com/photos/7383502/pexels-photo-7383502.jpeg?auto=compress&cs=tinysrgb&w=900');width:100%;aspect-ratio:1.45/1;min-height:180px;max-height:255px;border:5px solid rgba(255,248,233,.86);border-radius:19px;background-size:cover;background-position:center;background-repeat:no-repeat;background-color:#e8ddc8;box-shadow:0 12px 28px rgba(0,0,0,.22);transition:opacity .18s ease,transform .18s ease}
 .tea-arrow{width:42px;height:42px;border-radius:50%;border:1px solid rgba(244,222,176,.45);background:#f2d99e;color:#173c2b;font-size:2rem;line-height:1;display:grid;place-items:center;cursor:pointer;box-shadow:0 5px 13px rgba(0,0,0,.14);transition:transform .18s ease,background .18s ease}
 .tea-arrow:hover{transform:scale(1.07);background:#fff0c9}
+.tea-photo-credit{display:block;width:max-content;max-width:100%;margin:-4px auto 12px;color:rgba(255,248,233,.6);font-size:.66rem;text-decoration:underline;text-underline-offset:3px;transition:color .2s ease}.tea-photo-credit:hover{color:#f4d99d}
 .tea-carousel-copy{text-align:center}
 .tea-carousel-copy h4{font-family:'Noto Naskh Arabic','Vazirmatn',serif;font-size:1.55rem;color:#f4d99d;margin:3px 0 5px}
 .tea-carousel-copy>p{font-size:.86rem;line-height:2;color:rgba(255,248,233,.82);max-width:42ch;margin:0 auto}
@@ -928,6 +924,7 @@ footer{background:#102a21}footer .foot-grid{padding-top:44px}footer .fcol h4{fon
           <div class="tea-carousel-photo pos-00" id="teaCarouselPhoto" role="img" aria-label="تصویر دمنوش بابونه"></div>
           <button type="button" class="tea-arrow tea-next" id="teaNext" aria-label="دمنوش بعدی">›</button>
         </div>
+        <a class="tea-photo-credit" id="teaPhotoCredit" href="https://www.pexels.com/photo/chamomile-flowers-in-an-herbal-tea-7383502/" target="_blank" rel="noopener noreferrer">منبع تصویر: Pexels</a>
         <div class="tea-carousel-copy" aria-live="polite" aria-atomic="true">
           <h4 id="teaCarouselTitle">بابونه</h4>
           <p id="teaCarouselText">رایحه‌ای گلی و ملایم با رنگی طلایی؛ انتخابی خوش‌عطر برای دوست‌داران دمنوش‌های لطیف.</p>
@@ -1879,15 +1876,15 @@ setTimeout(function(){
   var root=document.getElementById('teaCarousel');
   if(!root)return;
   var items=[
-    {name:'بابونه',text:'رایحه‌ای گلی و ملایم با رنگی طلایی؛ انتخابی خوش‌عطر برای دوست‌داران دمنوش‌های لطیف.',taste:'گلی، ملایم و لطیف',pos:'pos-00'},
-    {name:'گل گاوزبان',text:'فنجانی با رنگ سرخ و عطر گل‌دار؛ طعمی گیاهی و آشنا برای علاقه‌مندان دمنوش‌های سنتی.',taste:'گل‌دار، گیاهی و خوش‌رنگ',pos:'pos-50-00'},
-    {name:'آویشن',text:'عطری نافذ و گیاهی با طعمی گرم و کمی تند؛ از رایحه‌های پررنگ و آشنای گیاهان معطر.',taste:'گیاهی، گرم و معطر',pos:'pos-100-00'},
-    {name:'کاکوتی',text:'گیاهی خوش‌عطر با رایحه‌ای کوهستانی و طعمی گیاهی؛ برای کسانی که دمنوش‌های معطر را می‌پسندند.',taste:'گیاهی، معطر و کمی تند',pos:'pos-00-50'},
-    {name:'به‌لیمو',text:'عطر روشن و مرکباتی با لطافتی دلنشین؛ انتخابی محبوب برای دوست‌داران رایحه‌های لیمویی.',taste:'مرکباتی، لطیف و خوش‌بو',pos:'pos-50-50'},
-    {name:'نعنا',text:'رایحه‌ای خنک و تازه با طعمی شفاف و آشنا؛ از انتخاب‌های پرطرفدار چایخانه.',taste:'خنک، تازه و نعناعی',pos:'pos-100-50'},
-    {name:'پونه',text:'رایحه‌ای سبز و نعناعی با طعمی مشخص و تازه؛ از عطرهای آشنای گیاهان معطر.',taste:'نعناعی، تازه و نافذ',pos:'pos-00-100'},
-    {name:'چای میوه‌ای',text:'ترکیبی رنگارنگ با حال‌وهوای میوه‌های خشک و رنگی دلنشین؛ طعمی میوه‌ای و چندلایه.',taste:'میوه‌ای، ملس و خوش‌رنگ',pos:'pos-50-100'},
-    {name:'چای سبز',text:'رنگی سبز و طلایی با طعمی گیاهی و کمی گس؛ انتخابی کلاسیک برای دوست‌داران چای سبک.',taste:'گیاهی، لطیف و کمی گس',pos:'pos-100-100'}
+    {name:'بابونه',text:'رایحه‌ای گلی و ملایم با رنگی طلایی؛ انتخابی خوش‌عطر برای دوست‌داران دمنوش‌های لطیف.',taste:'گلی، ملایم و لطیف',image:'https://images.pexels.com/photos/7383502/pexels-photo-7383502.jpeg?auto=compress&cs=tinysrgb&w=900',source:'https://www.pexels.com/photo/chamomile-flowers-in-an-herbal-tea-7383502/',sourceName:'Pexels'},
+    {name:'گل گاوزبان',text:'فنجانی با رنگ سرخ و عطر گل‌دار؛ طعمی گیاهی و آشنا برای علاقه‌مندان دمنوش‌های سنتی.',taste:'گل‌دار، گیاهی و خوش‌رنگ',image:'https://images.pexels.com/photos/37649555/pexels-photo-37649555/free-photo-of-elegant-herbal-tea-with-purple-flowers.jpeg?auto=compress&cs=tinysrgb&w=900',source:'https://www.pexels.com/photo/elegant-herbal-tea-with-purple-flowers-37649555/',sourceName:'Pexels'},
+    {name:'آویشن',text:'عطری نافذ و گیاهی با طعمی گرم و کمی تند؛ از رایحه‌های پررنگ و آشنای گیاهان معطر.',taste:'گیاهی، گرم و معطر',image:'https://images.pexels.com/photos/31146886/pexels-photo-31146886/free-photo-of-elegant-herbal-tea-in-vintage-cup.jpeg?auto=compress&cs=tinysrgb&w=900',source:'https://www.pexels.com/photo/elegant-herbal-tea-in-vintage-cup-31146886/',sourceName:'Pexels'},
+    {name:'کاکوتی',text:'گیاهی خوش‌عطر با رایحه‌ای کوهستانی و طعمی گیاهی؛ برای کسانی که دمنوش‌های معطر را می‌پسندند.',taste:'گیاهی، معطر و کمی تند',image:'https://images.pexels.com/photos/7303173/pexels-photo-7303173.jpeg?auto=compress&cs=tinysrgb&w=900',source:'https://www.pexels.com/photo/herbal-tea-in-glass-container-beside-a-ceramic-cup-7303173/',sourceName:'Pexels'},
+    {name:'به‌لیمو',text:'عطر روشن و مرکباتی با لطافتی دلنشین؛ انتخابی محبوب برای دوست‌داران رایحه‌های لیمویی.',taste:'مرکباتی، لطیف و خوش‌بو',image:'https://cdn.pixabay.com/photo/2013/01/08/01/26/tee-74351_1280.jpg',source:'https://pixabay.com/photos/tea-herbs-lemon-verbena-74351/',sourceName:'Pixabay'},
+    {name:'نعنا',text:'رایحه‌ای خنک و تازه با طعمی شفاف و آشنا؛ از انتخاب‌های پرطرفدار چایخانه.',taste:'خنک، تازه و نعناعی',image:'https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=900',source:'https://www.pexels.com/photo/peppermint-tea-on-teacup-1417945/',sourceName:'Pexels'},
+    {name:'پونه',text:'رایحه‌ای سبز و نعناعی با طعمی مشخص و تازه؛ از عطرهای آشنای گیاهان معطر.',taste:'نعناعی، تازه و نافذ',image:'https://images.pexels.com/photos/341514/pexels-photo-341514.jpeg?auto=compress&cs=tinysrgb&w=900',source:'https://www.pexels.com/photo/tea-bag-in-teacup-341514/',sourceName:'Pexels'},
+    {name:'چای میوه‌ای',text:'ترکیبی رنگارنگ با حال‌وهوای میوه‌های خشک و رنگی دلنشین؛ طعمی میوه‌ای و چندلایه.',taste:'میوه‌ای، ملس و خوش‌رنگ',image:'https://images.pexels.com/photos/16762556/pexels-photo-16762556/free-photo-of-tea-pitcher-glass-and-dry-fruit-slices.jpeg?auto=compress&cs=tinysrgb&w=900',source:'https://www.pexels.com/photo/tea-pitcher-glass-and-dry-fruit-slices-16762556/',sourceName:'Pexels'},
+    {name:'چای سبز',text:'رنگی سبز و طلایی با طعمی گیاهی و کمی گس؛ انتخابی کلاسیک برای دوست‌داران چای سبک.',taste:'گیاهی، لطیف و کمی گس',image:'https://images.pexels.com/photos/4390014/pexels-photo-4390014.jpeg?auto=compress&cs=tinysrgb&w=900',source:'https://www.pexels.com/photo/green-tea-with-leaves-on-white-background-4390014/',sourceName:'Pexels'}
   ]
   var index=0,photo=root.querySelector('#teaCarouselPhoto'),title=root.querySelector('#teaCarouselTitle'),desc=root.querySelector('#teaCarouselText'),taste=root.querySelector('#teaCarouselTaste'),count=root.querySelector('#teaCarouselCount');
   var dots=Array.prototype.slice.call(root.querySelectorAll('[data-tea-index]'));
@@ -1895,8 +1892,12 @@ setTimeout(function(){
   function show(next){
     index=(next+items.length)%items.length;
     var item=items[index];
-    photo.className='tea-carousel-photo '+item.pos;
+    photo.className='tea-carousel-photo';
+    photo.style.backgroundImage='url("'+item.image+'")';
+    photo.style.backgroundPosition='center';
     photo.setAttribute('aria-label','تصویر دمنوش '+item.name);
+    var credit=root.querySelector('#teaPhotoCredit');
+    if(credit){credit.href=item.source;credit.textContent='منبع تصویر: '+item.sourceName;}
     title.textContent=item.name;desc.textContent=item.text;taste.textContent=item.taste;
     count.textContent=fa(index+1)+' از ۹';
     dots.forEach(function(dot,i){var active=i===index;dot.classList.toggle('active',active);dot.setAttribute('aria-pressed',active?'true':'false');});
